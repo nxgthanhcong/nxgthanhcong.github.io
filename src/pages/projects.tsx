@@ -9,7 +9,6 @@ import {
 import { TwoOClockArrowIcon } from "../assets/icons";
 import { useProjectsQuery } from "../stores/services/portfolio-api";
 import { getExternalHostname } from "../utils/url";
-import { sortByYearDesc } from "../utils/sort";
 import { useDocumentTitle } from "../hooks";
 
 const Projects = () => {
@@ -27,7 +26,7 @@ const Projects = () => {
     return <SectionError />;
   }
 
-  const projectDataItems = sortByYearDesc(data);
+  const projectDataItems = data;
 
   return (
     <Container girdColVariant="lg:grid-cols-1">

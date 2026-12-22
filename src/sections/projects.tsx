@@ -14,7 +14,6 @@ import {
   useAboutInfomationQuery,
   useProjectsQuery,
 } from "../stores/services/portfolio-api";
-import { sortByYearDesc } from "../utils/sort";
 
 const Projects = () => {
   const [activedIndex, setActivedIndex] = useState(-1);
@@ -38,7 +37,7 @@ const Projects = () => {
     return <SectionError />;
   }
 
-  const projectDataItems = sortByYearDesc(data);
+  const projectDataItems = data;
 
   return (
     <div
@@ -53,7 +52,7 @@ const Projects = () => {
           <li
             key={index}
             className={
-              "hightlight-item group grid lg:grid-cols-8 mb-12 lg:mb-4 gap-x-8 rounded-md lg:p-4 duration-200 lg:hover:bg-[rgba(255,255,255,0.1)] lg:hover:shadow-[-1px_1px_10px_4px_rgba(0,0,0,0.02)] lg:hover:border-t lg:hover:border-[rgba(255,255,255,0.1)] gap-y-2 " +
+              "hightlight-item group grid lg:grid-cols-[160px_minmax(0,1fr)] mb-12 lg:mb-4 gap-x-8 rounded-md lg:p-4 duration-200 lg:hover:bg-[rgba(255,255,255,0.1)] lg:hover:shadow-[-1px_1px_10px_4px_rgba(0,0,0,0.02)] lg:hover:border-t lg:hover:border-[rgba(255,255,255,0.1)] gap-y-2 " +
               (activedIndex === -1 || index === activedIndex
                 ? "opacity-100"
                 : "opacity-50")
@@ -61,7 +60,7 @@ const Projects = () => {
             onMouseEnter={() => setActivedIndex(index)}
             onMouseLeave={() => setActivedIndex(-1)}
           >
-            <div className="col-span-3 lg:col-span-2">
+            <div className="col-span-3 lg:col-span-1">
               {item.imgUrl ? (
                 <button
                   type="button"
@@ -75,18 +74,18 @@ const Projects = () => {
                   }
                 >
                   <img
-                    className="h-[68px] w-[120px] object-cover bg-[rgba(255, 255, 255, 0.15)] rounded border-2 border-solid border-[rgba(255,255,255,0.1)] transition duration-200 hover:border-[rgba(94,234,212,0.5)]"
+                    className="aspect-video h-auto w-[160px] max-w-full object-cover bg-[rgba(255, 255, 255, 0.15)] rounded border-2 border-solid border-[rgba(255,255,255,0.1)] transition duration-200 hover:border-[rgba(94,234,212,0.5)]"
                     src={item.imgUrl}
                     alt={`${item.title} preview`}
-                    width="120px"
-                    height="68px"
+                    width="160"
+                    height="90"
                   />
                 </button>
               ) : (
                 // In-house systems have no public screenshot: show a neutral
                 // tile of the same size so the list stays balanced.
                 <div
-                  className="flex aspect-video w-[120px] flex-col items-center justify-center gap-1 rounded border-2 border-solid border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] text-slate-500"
+                  className="flex aspect-video w-[160px] max-w-full flex-col items-center justify-center gap-1 rounded border-2 border-solid border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] text-slate-500"
                   role="img"
                   aria-label={`${item.title}: internal system, no public screenshot`}
                 >
@@ -111,7 +110,7 @@ const Projects = () => {
                 </div>
               )}
             </div>
-            <div className="col-span-6 -order-1 lg:order-none">
+            <div className="col-span-6 -order-1 lg:order-none lg:col-span-1">
               <ItemTitle title={item.title} href={item.href} />
               <p className="mt-3 text-lg leading-5 text-slate-400">
                 {item.description}
