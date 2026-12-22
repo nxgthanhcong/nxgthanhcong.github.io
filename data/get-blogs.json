@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "href": "https://thongnao.vn/tin-nhanh/cloudflared-tunnel",
+    "imgUrl": "./assets/images/blogs/cloudflared.png",
+    "createDate": "Dec 2026",
+    "title": "cloudflared: đưa app ở máy mình lên Internet, không mở cổng"
+  },
+  {
+    "href": "https://thongnao.vn/lo-trinh/claude-code/claude-code-la-gi",
+    "imgUrl": "./assets/images/blogs/claude-code-la-gi.png",
+    "createDate": "Dec 2026",
+    "title": "Claude Code là gì? Khác ChatGPT và Copilot ở chỗ nào"
+  },
+  {
+    "href": "https://thongnao.vn/lo-trinh/hieu-ai/model-hoc-cai-gi-weight-loss-gradient-descent",
+    "imgUrl": "./assets/images/blogs/model-hoc-cai-gi.png",
+    "createDate": "Dec 2026",
+    "title": "Model AI \"học\" là học cái gì? Weight, loss và gradient descent"
+  },
+  {
+    "href": "https://thongnao.vn/lo-trinh/sql-phong-van/join-trong-sql",
+    "imgUrl": "./assets/images/blogs/join-trong-sql.png",
+    "createDate": "Dec 2026",
+    "title": "JOIN trong SQL: INNER JOIN, LEFT JOIN và câu hỏi phỏng vấn hay gặp"
+  }
+]
