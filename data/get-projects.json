@@ -21,70 +21,6 @@
     ]
   },
   {
-    "year": 2026,
-    "imgUrl": "./assets/images/otpbox.svg",
-    "title": "OTPBox",
-    "madeAt": "Side project",
-    "description": "A SaaS that gives teams many mail addresses and shows incoming verification emails automatically, paid by usage from a prepaid wallet. I built and ran it alone, from spec to launch in five days across 14 pull requests. Each user’s mail is isolated with PostgreSQL row-level security, payments arrive through a signed bank webhook, and mail flows from Cloudflare Email Routing through a Worker to the API.",
-    "tags": [
-      {
-        "title": "NestJS"
-      },
-      {
-        "title": "Next.js"
-      },
-      {
-        "title": "PostgreSQL"
-      },
-      {
-        "title": "Cloudflare"
-      }
-    ]
-  },
-  {
-    "year": 2026,
-    "imgUrl": "./assets/images/thong-nao.svg",
-    "title": "Thông Não",
-    "madeAt": "Side project",
-    "href": "https://thongnao.vn",
-    "description": "A Vietnamese site for developers: browser-only tools (JSON, JWT, Base64 and timestamp utilities), learning paths such as SQL interview prep, and tech news digests. Built with Astro and TypeScript, served from my own VPS behind Cloudflare Tunnel. Lighthouse mobile scores 100 across the board, and an automated post-build check validates titles, canonicals, JSON-LD and the sitemap.",
-    "tags": [
-      {
-        "title": "Astro"
-      },
-      {
-        "title": "TypeScript"
-      },
-      {
-        "title": "Cloudflare"
-      },
-      {
-        "title": "Docker"
-      }
-    ]
-  },
-  {
-    "year": 2026,
-    "imgUrl": "./assets/images/vps-platform.svg",
-    "title": "Self-hosted deploy platform",
-    "madeAt": "Personal infrastructure",
-    "description": "A single self-managed server that hosts several of my own products, with a release pipeline I designed so that deploys have no downtime and a bad build never takes traffic. A push to main builds in CI, and the new version only goes live after it passes its health checks, switching over blue/green. Backups, alerting and a status page run automatically. I documented the whole setup as a playbook so a newcomer or an AI agent can rebuild it from an empty server.",
-    "tags": [
-      {
-        "title": "Docker"
-      },
-      {
-        "title": "Caddy"
-      },
-      {
-        "title": "Cloudflare"
-      },
-      {
-        "title": "GitHub Actions"
-      }
-    ]
-  },
-  {
     "year": 2025,
     "imgUrl": "./assets/images/fms.svg",
     "title": "FMS",
@@ -154,12 +90,64 @@
     ]
   },
   {
+    "year": 2026,
+    "imgUrl": "./assets/images/otpbox.svg",
+    "title": "OTPBox",
+    "madeAt": "Freelance",
+    "href": "https://otpbox.trade",
+    "description": "A SaaS that gives teams many mail addresses and shows incoming verification emails automatically, paid by usage from a prepaid wallet. I built and ran it alone, from spec to launch in five days across 14 pull requests. Each user’s mail is isolated with PostgreSQL row-level security, payments arrive through a signed bank webhook, and mail flows from Cloudflare Email Routing through a Worker to the API.",
+    "tags": [
+      {
+        "title": "Freelance"
+      },
+      {
+        "title": "NestJS"
+      },
+      {
+        "title": "Next.js"
+      },
+      {
+        "title": "PostgreSQL"
+      },
+      {
+        "title": "Cloudflare"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "imgUrl": "./assets/images/vps-platform.svg",
+    "title": "Self-hosted deploy platform",
+    "madeAt": "Freelance",
+    "description": "A single self-managed server that hosts several of my own products, with a release pipeline I designed so that deploys have no downtime and a bad build never takes traffic. A push to main builds in CI, and the new version only goes live after it passes its health checks, switching over blue/green. Backups, alerting and a status page run automatically. I documented the whole setup as a playbook so a newcomer or an AI agent can rebuild it from an empty server.",
+    "tags": [
+      {
+        "title": "Freelance"
+      },
+      {
+        "title": "Docker"
+      },
+      {
+        "title": "Caddy"
+      },
+      {
+        "title": "Cloudflare"
+      },
+      {
+        "title": "GitHub Actions"
+      }
+    ]
+  },
+  {
     "year": 2025,
     "imgUrl": "./assets/images/dblstore.svg",
     "title": "DBL Store",
     "madeAt": "Freelance",
     "description": "An automated online store for digital goods, with 800 users and 1,433 orders so far. I built it end to end, from the storefront and API to deployment on a VPS with Docker. Customers sign in with Google, top up a prepaid wallet by bank transfer (credited in seconds through an idempotent payment webhook), buy in one click, and receive the item instantly. Purchases run in row-locked transactions, so nothing is sold twice or overdrawn.",
     "tags": [
+      {
+        "title": "Freelance"
+      },
       {
         "title": "Next.js"
       },
@@ -168,6 +156,31 @@
       },
       {
         "title": "PostgreSQL"
+      },
+      {
+        "title": "Docker"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "imgUrl": "./assets/images/thong-nao.svg",
+    "title": "Thông Não",
+    "madeAt": "Side project",
+    "href": "https://thongnao.vn",
+    "description": "A Vietnamese site for developers: browser-only tools (JSON, JWT, Base64 and timestamp utilities), learning paths such as SQL interview prep, and tech news digests. Built with Astro and TypeScript, served from my own VPS behind Cloudflare Tunnel. Lighthouse mobile scores 100 across the board, and an automated post-build check validates titles, canonicals, JSON-LD and the sitemap.",
+    "tags": [
+      {
+        "title": "Side project"
+      },
+      {
+        "title": "Astro"
+      },
+      {
+        "title": "TypeScript"
+      },
+      {
+        "title": "Cloudflare"
       },
       {
         "title": "Docker"
