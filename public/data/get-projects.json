@@ -4,7 +4,7 @@
     "imgUrl": "./assets/images/fms-aqua.svg",
     "title": "FMS Aqua",
     "madeAt": "Excel Technologies",
-    "description": "The management system behind GreenFeed’s fish farms, in daily use across about 40 ponds since September 2026. It covers production, planning, materials, and feed and supply inventory, and integrates with Solomon. Its reconciliation view checks every warehouse issue against what each pond actually consumed, so gaps show up the same day.",
+    "description": "The management system behind GreenFeed’s fish farms, in daily use since August 2026 across 2 farms and 75 ponds, about 40 of them in production. Every pond action is a signed ledger entry, so stock, FCR and survival are computed on read and back-dated edits stay correct. Daily work plans flow from approval to material request to stock issue (2,400+ plans and 3,800+ issues so far), and a reconciliation view checks each warehouse issue against what the pond actually used, so gaps show up the same day. I work in a 6-person team, mainly on production operations and daily plans, and it integrates with Solomon.",
     "tags": [
       {
         "title": ".NET"
@@ -21,11 +21,75 @@
     ]
   },
   {
+    "year": 2026,
+    "imgUrl": "./assets/images/otpbox.svg",
+    "title": "OTPBox",
+    "madeAt": "Side project",
+    "description": "A SaaS that gives teams many mail addresses and shows incoming verification emails automatically, paid by usage from a prepaid wallet. I built and ran it alone, from spec to launch in five days across 14 pull requests. Each user’s mail is isolated with PostgreSQL row-level security, payments arrive through a signed bank webhook, and mail flows from Cloudflare Email Routing through a Worker to the API.",
+    "tags": [
+      {
+        "title": "NestJS"
+      },
+      {
+        "title": "Next.js"
+      },
+      {
+        "title": "PostgreSQL"
+      },
+      {
+        "title": "Cloudflare"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "imgUrl": "./assets/images/thong-nao.svg",
+    "title": "Thông Não",
+    "madeAt": "Side project",
+    "href": "https://thongnao.vn",
+    "description": "A Vietnamese site for developers: browser-only tools (JSON, JWT, Base64 and timestamp utilities), learning paths such as SQL interview prep, and tech news digests. Built with Astro and TypeScript, served from my own VPS behind Cloudflare Tunnel. Lighthouse mobile scores 100 across the board, and an automated post-build check validates titles, canonicals, JSON-LD and the sitemap.",
+    "tags": [
+      {
+        "title": "Astro"
+      },
+      {
+        "title": "TypeScript"
+      },
+      {
+        "title": "Cloudflare"
+      },
+      {
+        "title": "Docker"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "imgUrl": "./assets/images/vps-platform.svg",
+    "title": "Self-hosted deploy platform",
+    "madeAt": "Personal infrastructure",
+    "description": "A single self-managed server that hosts several of my own products, with a release pipeline I designed so that deploys have no downtime and a bad build never takes traffic. A push to main builds in CI, and the new version only goes live after it passes its health checks, switching over blue/green. Backups, alerting and a status page run automatically. I documented the whole setup as a playbook so a newcomer or an AI agent can rebuild it from an empty server.",
+    "tags": [
+      {
+        "title": "Docker"
+      },
+      {
+        "title": "Caddy"
+      },
+      {
+        "title": "Cloudflare"
+      },
+      {
+        "title": "GitHub Actions"
+      }
+    ]
+  },
+  {
     "year": 2025,
     "imgUrl": "./assets/images/fms.svg",
     "title": "FMS",
     "madeAt": "GreenFeed",
-    "description": "The system that runs daily operations at GreenFeed’s 32 pig farms for about 1,000 users, from production and planning to sales and transport. I was one of three engineers on the Sales module, which turns a weighed pig into an order, a price, and an e-invoice (around 130 a day) and hands the final transaction to SAP. Unit prices come from SAP and weights straight from the scale software, replacing Excel sheets and paper slips, and stock and pig status update the moment a sale closes.",
+    "description": "The system that runs daily operations at GreenFeed’s 30+ pig farms for about 1,000 users, from production and planning to sales and transport. I was one of three engineers on the Sales module and its main author, which turns a weighed pig into an order, a price, and an e-invoice (about 70 a day, up to 120 at peak) and hands the final transaction to SAP. Over VND 10 trillion in invoiced sales has flowed through the module since launch, so the pricing and invoice logic is built to be exact and safe to retry. Unit prices come from SAP and weights straight from the scale software, replacing Excel sheets and paper slips, and stock and pig status update the moment a sale closes.",
     "tags": [
       {
         "title": ".NET"
@@ -38,6 +102,27 @@
       },
       {
         "title": "SAP"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "imgUrl": "./assets/images/sb-worker.svg",
+    "title": "SB Worker",
+    "madeAt": "GreenFeed · Excel Technologies",
+    "description": "A background service that moves orders and stock documents from an Odoo-based multi-channel sales system into the Solomon accounting ERP: more than 600,000 orders and 85,000 stock documents since 2025, from about 20 points of sale. 80% of orders reach the ERP within 15 minutes of invoicing and 99.6% within an hour. A midnight reconciliation catches the orders the main flow misses (161 in 36 days), retries are safe where the target has no duplicate protection, and every API call is logged and reported to Teams. I built it alone at GreenFeed and keep upgrading it at Excel Technologies.",
+    "tags": [
+      {
+        "title": ".NET"
+      },
+      {
+        "title": "SQL Server"
+      },
+      {
+        "title": "Quartz.NET"
+      },
+      {
+        "title": "Solomon"
       }
     ]
   },
@@ -70,11 +155,10 @@
   },
   {
     "year": 2025,
-    "imgUrl": "./assets/images/dblstore.webp",
+    "imgUrl": "./assets/images/dblstore.svg",
     "title": "DBL Store",
     "madeAt": "Freelance",
-    "href": "https://dblstore.net/",
-    "description": "An online store for Dragon Ball Legends game accounts with 800 users and 1,433 orders so far. I built it end to end, from the storefront and API to deployment on a VPS with Docker. Customers sign in with Google, top up points, pick an account within their budget, and receive it instantly.",
+    "description": "An automated online store for digital goods, with 800 users and 1,433 orders so far. I built it end to end, from the storefront and API to deployment on a VPS with Docker. Customers sign in with Google, top up a prepaid wallet by bank transfer (credited in seconds through an idempotent payment webhook), buy in one click, and receive the item instantly. Purchases run in row-locked transactions, so nothing is sold twice or overdrawn.",
     "tags": [
       {
         "title": "Next.js"
