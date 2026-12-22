@@ -11,7 +11,7 @@
       "href": "https://nxgthanhcong.github.io"
     }
   ],
-  "summary": "Backend-focused software engineer with 4+ years of experience building reliable, secure systems for telecom, finance, and agriculture, used across 32 farms, 70 telecom branches and 1,000+ users, and integrating SAP, Solomon, Odoo, MoMo, and banking APIs. I work mostly in .NET with SQL Server and PostgreSQL, care most about query performance, clean APIs, security, and system integration, and ship the frontend in React when a feature needs it end to end.",
+  "summary": "Backend-focused software engineer with 4+ years of experience building reliable, secure systems for telecom, finance, and agriculture, used across 30+ farms, 70 telecom branches and 1,000+ users, and integrating SAP, Solomon, Odoo, MoMo, and banking APIs. I work mostly in .NET with SQL Server and PostgreSQL, care most about query performance, clean APIs, security, and system integration, and ship the frontend in React when a feature needs it end to end.",
   "skills": [
     {
       "group": "Backend",
@@ -21,7 +21,11 @@
         "ASP.NET MVC",
         "ServiceStack",
         "NestJS",
-        "REST APIs"
+        "REST APIs",
+        "Dapper",
+        "EF Core",
+        "Quartz.NET",
+        "Clean Architecture"
       ]
     },
     {
@@ -30,7 +34,9 @@
         "SQL Server",
         "PostgreSQL",
         "MySQL",
-        "Redis"
+        "Redis",
+        "Stored procedures",
+        "Row-level security"
       ]
     },
     {
@@ -41,7 +47,9 @@
         "Next.js",
         "Redux Toolkit",
         "Tailwind CSS",
-        "jQuery"
+        "jQuery",
+        "Ant Design",
+        "Astro"
       ]
     },
     {
@@ -53,7 +61,14 @@
         "MoMo",
         "Kafka",
         "Elasticsearch / Kibana",
-        "Docker"
+        "Docker",
+        "Caddy",
+        "Cloudflare (Tunnel, Access, Workers)",
+        "GitHub Actions",
+        "GitLab CI",
+        "Grafana / Loki",
+        "Telegram Bot API",
+        "SePay"
       ]
     },
     {
@@ -62,7 +77,7 @@
         "Git",
         "GitHub",
         "GitLab",
-        "Claude Code"
+        "Claude Code (agents, MCP)"
       ]
     },
     {

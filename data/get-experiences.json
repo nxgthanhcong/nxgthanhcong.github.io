@@ -5,7 +5,7 @@
     "position": "Software Engineer",
     "company": "Excel Technologies",
     "href": "https://exceltech.vn/",
-    "description": "Building FMS Aqua, GreenFeed’s fish farm management system, as an outsourced project, including its warehouse integration, with Claude Code at the center of how I design, build, and review.",
+    "description": "Building FMS Aqua, GreenFeed’s fish farm management system, as an outsourced project, while maintaining the Sales module of FMS and SB Worker. Claude Code is at the center of how I design, build, and review.",
     "tags": [
       {
         "title": ".NET"
@@ -21,9 +21,13 @@
       }
     ],
     "highlights": [
-      "Building FMS Aqua, the management system for GreenFeed’s fish farms, as an outsourced project; in daily use across about 40 ponds since September 2026.",
+      "Building FMS Aqua, the management system for GreenFeed’s fish farms, in a 6-person team; in daily use since August 2026 across 2 farms and 75 ponds, with 12,000+ logged operations and 2,400+ daily work plans.",
+      "Designed a signed event ledger for each grow-out batch: stock count, FCR and survival are computed on read, so back-dated edits stay correct.",
+      "Built the daily plan → approval → material request → stock issue flow (3,800+ issues), with server-side stock and feed limits.",
       "Built the warehouse integration and a daily reconciliation that compares feed and supplies issued with what each pond actually used, so over-issue or over-use shows up the same day instead of at stock count.",
-      "Use Claude Code as the core of how I design, implement, and review features."
+      "Rewrote water-quality alerting by days of culture, sending one notification per user, per batch, per day.",
+      "Set up the team’s AI coding-agent workflow with Claude Code: a shared config repo, 13 workflow commands, and read-only access to databases and Grafana.",
+      "Maintained the Sales module of FMS and upgraded SB Worker, the order-sync service I first built at GreenFeed, alongside building FMS Aqua."
     ]
   },
   {
@@ -51,11 +55,12 @@
       }
     ],
     "highlights": [
-      "Built the Sales module of FMS, the system running 32 pig farms for about 1,000 users, in a 14-person team (3 on Sales).",
+      "Built the Sales module of FMS, the system running 30+ pig farms for about 1,000 users, in a 14-person team (3 on Sales), and was its main author.",
       "Replaced Excel sheets and paper slips with one digital flow from order to e-invoice: unit prices pulled from SAP and weights read directly from the automatic scale software.",
-      "Calculated price and payment from each pig’s actual weight and issued around 130 e-invoices a day with no invoicing errors, sending final transactions back to SAP.",
+      "Calculated price and payment from each pig’s actual weight and issued an e-invoice for every order, about 70 a day and up to 120 at peak, with no technical invoicing errors, sending final transactions back to SAP.",
+      "Built the money path of the Sales module (pricing, invoicing, SAP sync), which has carried over VND 10 trillion in invoiced sales since launch; added per-step checkpoints so a failure mid-flow resumes in place without duplicating an invoice.",
       "Synced stock and pig status with the inventory and pig-status modules in real time.",
-      "Built background workers that sync orders from Odoo to Solomon, 1,000–2,000 transactions a day."
+      "Built SB Worker, background workers that sync orders and stock documents from Odoo to Solomon: 1,000+ transactions a day, 600,000+ orders so far, 99.6% in the ERP within an hour. It later moved with me to Excel Technologies."
     ]
   },
   {
@@ -64,7 +69,7 @@
     "position": "Full-Stack Developer",
     "company": "Freelance",
     "freelance": true,
-    "description": "Building e-commerce sites and Telegram bots for individual clients, end to end: backend, frontend, and deployment on a VPS with Docker. The largest so far is DBL Store.",
+    "description": "Building e-commerce sites and Telegram bots for individual clients, end to end: backend, frontend, and deployment on a VPS with Docker. The largest so far is DBL Store, an automated digital-goods store.",
     "tags": [
       {
         "title": "NestJS"
@@ -83,7 +88,7 @@
       }
     ],
     "highlights": [
-      "DBL Store: an online store for game accounts with 800 users and 1,433 orders; Google sign-in, points top-up, and instant delivery.",
+      "DBL Store: an automated digital-goods store with 800 users and 1,433 orders; Google sign-in, prepaid wallet top-up through a bank webhook, and instant delivery. Blue/green deploys with no downtime and an ops bot on Telegram.",
       "Telegram bots that crunch data and run custom commands for individual clients.",
       "Deliver end to end, from backend and frontend to deployment on a VPS with Docker."
     ]
